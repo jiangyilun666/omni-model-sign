@@ -1,0 +1,45 @@
+{
+  "name": "omni-model-sign",
+  "version": "0.1.0",
+  "description": "Provenance signatures for local AI model files: ECDSA P-256 / SHA-256 over omni-model-v1:<sha256>, sign + verify CLI, zero dependencies, TypeScript, native on Node 24. Extracted from Omni.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "bin": {
+    "omni-model-sign": "./src/cli.ts"
+  },
+  "files": [
+    "src",
+    "SPEC.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "ai-models",
+    "model-provenance",
+    "model-signing",
+    "ecdsa",
+    "p256",
+    "sha256",
+    "supply-chain",
+    "typescript",
+    "zero-dependencies",
+    "omni"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jiangyilun666/omni-model-sign.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jiangyilun666/omni-model-sign/issues"
+  },
+  "homepage": "https://github.com/jiangyilun666/omni-model-sign#readme"
+}
