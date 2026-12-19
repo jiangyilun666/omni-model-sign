@@ -17,6 +17,7 @@
     "src",
     "SPEC.md",
     "README.md",
+    "README.zh-CN.md",
     "LICENSE"
   ],
   "scripts": {
