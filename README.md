@@ -1,5 +1,7 @@
 # omni-model-sign
 
+**中文说明：[README.zh-CN.md](README.zh-CN.md)**
+
 **Provenance signatures for local AI model files.** Know that the `.gguf` (or any file) on your disk is exactly the one someone you trust signed — before you load it.
 
 - **Format:** detached JSON `<file>.sig` containing **ECDSA P-256 / SHA-256** over the UTF-8 string `omni-model-v1:<sha256 hex of the file>` (signature in IEEE-P1363 raw `r||s` form).
@@ -96,6 +98,6 @@ node --test
 
 ## Origin & license
 
-Extracted from **[Omni](https://github.com/jiangyilun666/omni)** — a self-hosted desktop fleet of digital employees (Apache-2.0), where it guards the local-model trust boundary (`docs/MODEL-SIGNING.md`, `electron/model-trust.cjs`). Sibling project: **[omni-trust](https://github.com/jiangyilun666/omni-trust)** — the policy/audit/SSRF/vault kernel.
+Extracted from **[Omni](https://github.com/jiangyilun666/omni)** — a self-hosted desktop fleet of digital employees (Apache-2.0), where it guards the local-model trust boundary (`docs/MODEL-SIGNING.md`, `electron/model-trust.cjs`). Sibling project: **[omni-trust](https://github.com/jiangyilun666/omni-trust)** — the policy/audit/SSRF/vault kernel. Related demo: **[omni-evidence-demo](https://github.com/jiangyilun666/omni-evidence-demo)** — an end-to-end evidence-chain demo of the sibling projects (omni-guard, omni-receipt, agent-supply); it does not sign model files or depend on this package.
 
 Apache-2.0. Copyright 2026 Omni contributors.
