@@ -1,5 +1,8 @@
 # omni-model-sign
 
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/jiangyilun666/omni-model-sign/badge)](https://scorecard.dev/viewer/?uri=github.com/jiangyilun666/omni-model-sign)
+
+
 **中文说明：[README.zh-CN.md](README.zh-CN.md)**
 
 **Provenance signatures for local AI model files.** Know that the `.gguf` (or any file) on your disk is exactly the one someone you trust signed — before you load it.
